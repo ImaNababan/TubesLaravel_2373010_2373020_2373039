@@ -1,0 +1,143 @@
+/* ===== Tema Tosca - Sistem Pengajuan Surat ===== */
+:root {
+    --tosca: #17a2a8;
+    --tosca-dark: #128a90;
+    --tosca-light: #5fc9ce;
+    --tosca-bg: #e6f7f8;
+}
+
+/* Header & Sidebar accent */
+.main-header[data-background-color="purple"],
+.main-header[data-background-color="purple"] .navbar-header {
+    background: var(--tosca) !important;
+}
+
+.sidebar .nav>.nav-item a[data-toggle=collapse][aria-expanded=true]:before,
+.sidebar .nav>.nav-item.active:hover>a:before,
+.sidebar .nav>.nav-item.active>a:before {
+    background: var(--tosca) !important;
+}
+
+.sidebar .nav>.nav-item.active>a i,
+.sidebar .nav>.nav-item a:focus i,
+.sidebar .nav>.nav-item a:hover i,
+.sidebar .nav>.nav-item a[data-toggle=collapse][aria-expanded=true] i {
+    color: var(--tosca) !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--tosca) !important;
+    border-color: var(--tosca) !important;
+}
+.btn-primary:disabled, .btn-primary:focus, .btn-primary:hover {
+    background: var(--tosca-dark) !important;
+    border-color: var(--tosca-dark) !important;
+}
+.btn-border.btn-primary {
+    color: var(--tosca) !important;
+    border: 1px solid var(--tosca) !important;
+}
+.btn-link.btn-primary, .btn-link.btn-primary:hover {
+    color: var(--tosca) !important;
+}
+
+/* Text & badges */
+.text-primary, .text-primary a {
+    color: var(--tosca) !important;
+}
+.badge-primary {
+    background: var(--tosca) !important;
+}
+.bg-primary { background-color: var(--tosca) !important; }
+.bg-primary-gradient {
+    background: var(--tosca) !important;
+    background: linear-gradient(-45deg, var(--tosca-dark), var(--tosca)) !important;
+}
+
+/* Links / form focus */
+a, .text-primary a:hover, .text-primary:hover {
+    color: var(--tosca);
+}
+.form-control:focus {
+    border-color: var(--tosca-light) !important;
+    box-shadow: 0 0 0 .2rem rgba(23,162,168,.15) !important;
+}
+
+/* Pagination */
+.pagination.pg-primary > li.active > a,
+.pagination.pg-primary > li.active > span,
+.pagination.pg-primary > li.active:first-child > a,
+.pagination.pg-primary > li.active:last-child > a {
+    background: var(--tosca) !important;
+    border-color: var(--tosca) !important;
+}
+
+/* Nav line / tabs */
+.nav.nav-line .nav-link.active,
+.nav.nav-line .nav-link:focus,
+.nav.nav-line .nav-link:hover {
+    color: var(--tosca) !important;
+    border-color: var(--tosca) !important;
+}
+
+/* Card stat icons */
+.card-stats .icon-big.icon-primary {
+    background: var(--tosca) !important;
+}
+
+/* Toggle / page title accents */
+.page-title {
+    border-left: 4px solid var(--tosca);
+    padding-left: 12px;
+}
+
+/* Dashboard stat cards */
+.stat-card {
+    border-radius: 8px;
+    padding: 1.25rem;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 15px 1px rgba(69,65,78,.08);
+}
+.stat-card .stat-icon {
+    font-size: 2rem;
+    opacity: .85;
+}
+.stat-card .stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1;
+}
+.stat-card .stat-label {
+    font-size: .8rem;
+    opacity: .9;
+    margin-top: .25rem;
+}
+.stat-card.stat-tosca { background: linear-gradient(135deg, var(--tosca), var(--tosca-dark)); }
+.stat-card.stat-warning { background: linear-gradient(135deg, #ffc04d, #ffa534); }
+.stat-card.stat-success { background: linear-gradient(135deg, #4fdc6c, #35cd3a); }
+.stat-card.stat-danger { background: linear-gradient(135deg, #ff7a82, #f3545d); }
+.stat-card.stat-info { background: linear-gradient(135deg, #6cc3fb, #36a3f7); }
+
+.card-chart-wrap {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 15px 1px rgba(69,65,78,.08);
+    padding: 1.25rem;
+}
+
+/* Status badges - softer style */
+.badge-status {
+    padding: .35rem .75rem;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .02em;
+}
+.badge-status-menunggu { background: #fff3cd; color: #946c00; }
+.badge-status-disetujui { background: #d6f5e8; color: #0c7a52; }
+.badge-status-ditolak { background: #fde0e1; color: #c0303a; }
+.badge-status-selesai { background: var(--tosca-bg); color: var(--tosca-dark); }
